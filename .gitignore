@@ -1,0 +1,21 @@
+# Certificados digitais e segredos (nunca versionar)
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+
+# Configuracoes reais do ambiente (manter apenas os *.example.json)
+senhas.json
+mapeamento.json
+config/senhas.json
+config/mapeamento.json
+
+# Logs, backups e arquivos temporarios
+*.log
+*.log.old
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db

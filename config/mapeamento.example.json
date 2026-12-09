@@ -1,0 +1,30 @@
+{
+  "grupos_acesso_total": ["GRP-CERT-TODOS"],
+  "certificados": [
+    {
+      "id": "11111111000111",
+      "nome": "01 - Empresa Matriz",
+      "unidade": "MTZ",
+      "grupos": ["GRP-FATURAMENTO", "GRP-FISCAL"]
+    },
+    {
+      "id": "22222222000122",
+      "nome": "02 - Empresa Filial A",
+      "unidade": "FIL",
+      "grupos": ["GRP-FILIAL-A"]
+    },
+    {
+      "id": "33333333000133",
+      "nome": "03 - Holding",
+      "unidade": "MTZ",
+      "grupos": []
+    },
+    {
+      "id": "44444444444",
+      "nome": "Diretor (e-CPF)",
+      "unidade": "MTZ",
+      "grupos": ["GRP-DIRETORIA"],
+      "exceto": ["GRP-CERT-TODOS"]
+    }
+  ]
+}
